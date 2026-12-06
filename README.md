@@ -148,11 +148,11 @@ The supported release command builds with fresh title-specific selective PGO and
 stages the public player layout through the pinned shared engine:
 
 ```powershell
-Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
+python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN
 ```
 
 ```sh
-Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
+python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN
 ```
 
 The channel is required. Profile training is a build step, not gameplay or audio
