@@ -38,6 +38,6 @@ No audio or complete course coverage is claimed by the private check.
 
 The v0.1.0 feature release uses production builds without developer tooling.
 Windows ZIP and native Linux AppImage packaging delegate to the shared
-framework through tools/package_release.sh and tools/package_native_appimage.sh.
+Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
 Release checks cover embedded version/profile, package defaults, dependencies,
 translation resources and bounded OpenGL startup with automatic OpenBIOS.

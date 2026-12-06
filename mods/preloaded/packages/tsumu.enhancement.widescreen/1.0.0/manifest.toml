@@ -1,7 +1,7 @@
 format_version = 5
 id = "tsumu.enhancement.widescreen"
 version = "1.0.0"
-name = "Tsumu Adaptive View"
+name = "Widescreen"
 author = "mstan"
 description = "Native geometry rendered into the live window aspect, with screen-space menus and HUD preserved."
 resolver = "declarative"
@@ -12,7 +12,7 @@ game_id = "SLPS-02253"
 
 [[feature]]
 id = "widescreen"
-name = "Adaptive Widescreen"
+name = "Widescreen"
 description = "Reveal the wider 3D puzzle view using the enhanced renderer."
 group = "Visual"
 default_enabled = true
@@ -27,7 +27,7 @@ type = "choice"
 default = "adaptive"
 [[option.choice]]
 value = "adaptive"
-label = "Adaptive (fit window)"
+label = "Fit to screen"
 [[option.choice]]
 value = "4:3"
 label = "4:3"

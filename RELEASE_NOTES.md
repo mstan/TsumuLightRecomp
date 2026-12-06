@@ -31,8 +31,8 @@ Release checks cover package versions, profiles, defaults, translation resources
 dependencies and bounded OpenGL startup; complete course and audio coverage
 are not claimed.
 
-Production release packaging: tools/package_release.sh for Windows and
-tools/package_native_appimage.sh for Linux, after building the runtime.
+Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
+Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
 Both delegate staging and executable-contract checks to the pinned framework.
 
 ---

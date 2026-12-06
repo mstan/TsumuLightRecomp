@@ -1,0 +1,24 @@
+["title"]
+"executable" = "Tsumu_Light_Recompiled"
+"window_title" = "Tsumu Light"
+"staged_game_config" = "@BUILD@/profiles/@PROFILE@/game.toml"
+"cover" = "recomp/launcher/boxart.tga"
+"widescreen_mod" = "tsumu.enhancement.widescreen"
+
+["build"]
+"netplay" = false
+"hook_sources" = ["src/tsumu_presentation.c"]
+"pgxp" = true
+"reference_pgxp" = false
+"reference_preloaded_mods" = "NONE"
+"copy_directories" = ["translations"]
+
+[["build"."profile_configs"]]
+"source" = "game.toml"
+"output" = "@BUILD@/profiles/@PROFILE@/game.toml"
+"cutoff_section" = "audit"
+
+["build"."profile_configs"."reference_replacements"]
+"bios_hle = true" = "bios_hle = false"
+"geometry_correction = true" = "geometry_correction = false"
+"perspective_texturing = true" = "perspective_texturing = false"

@@ -26,8 +26,7 @@ regenerate = true
 mode = "none"
 
 [overlay_toolchain]
-# Preserve the existing release's fallback for uncovered executable ranges.
-ship = true
+ship = false
 
 [payload]
 start_here = "packaging/release/START_HERE.txt"
@@ -42,8 +41,11 @@ files = [
 ]
 
 [linux]
-app_run = "packaging/linux/AppRun"
 desktop_file = "packaging/linux/io.github.mstan.TsumuLightRecomp.desktop"
 icon = "recomp/launcher/boxart.tga"
 payload_dir = "tsumulightrecomp"
 env_prefix = "TSUMU_RECOMP"
+
+[diagnostics]
+game_id = "SLPS-02253"
+package_id = "slps-02253.diagnostics"
