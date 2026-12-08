@@ -47,5 +47,6 @@ payload_dir = "tsumulightrecomp"
 env_prefix = "TSUMU_RECOMP"
 
 [diagnostics]
+allow_hd_textures = true
 game_id = "SLPS-02253"
 package_id = "slps-02253.diagnostics"
