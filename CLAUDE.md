@@ -13,7 +13,7 @@ This project inherits, in order:
    evidence, not authority; first-divergence; no guessing).
 2. `F:/Projects/recomp-template/HLE.md` is authoritative for build-selected
    HLE/LLE and caller contracts; it supersedes older blanket HLE prohibitions.
-3. The framework constitution at `psxrecomp-v4/CLAUDE.md` — a junction →
+3. The framework constitution at `psxrecomp/CLAUDE.md` — a junction →
    a psxrecomp worktree. Read it first: no stubs, recompiled-BIOS-first,
    fix the framework/runtime/config and
    **regenerate** — never hand-edit `generated/`.
@@ -30,7 +30,7 @@ This project inherits, in order:
   not be committed. See `.gitignore`.
 - Tracked: `game.toml`, `seeds/`, `annotations/`, `ghidra/instructions.txt`,
   `ghidra/scripts/`, `ghidra/annotations/`, `CMakeLists.txt`, `tools/`, docs.
-- Codegen/runtime fixes belong in the framework (`psxrecomp-v4/`) or in
+- Codegen/runtime fixes belong in the framework (`psxrecomp/`) or in
   per-game `game.toml` config — never in `generated/*.c`. A fix that only this
   game needs is a smell; prefer a class fix that the next title inherits.
 - After every run, resolve all dispatch misses before any other debugging.
