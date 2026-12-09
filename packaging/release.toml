@@ -37,6 +37,7 @@ files = [
     "LICENSE", "PERMISSIONS.md",
     "docs/PARITY_QUALIFICATION.md",
     "translations/tsumu.toml",
+    "recomplauncher.json",
     { from = "packaging/release/input.ini", to = "input.ini" },
 ]
 
