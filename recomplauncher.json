@@ -1,0 +1,66 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Tsumu Light Recompiled",
+  "repo": "mstan/TsumuLightRecomp",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your Tsumu Light disc (Japan, SLPS-02253): pick the .cue file with its .bin beside it, or a .chd.",
+      "help": "Keep the raw .bin/.cue or .chd dump. A 2048-byte .iso drops the game's streamed audio.",
+      "formats": [{ "type": "file", "extensions": ["cue", "bin", "chd"] }],
+      "check": { "ids": ["SLPS-02253"] },
+      "dumps": [
+        { "name": "Japan", "size": 118416144, "crc32": "08ce0ae6" }
+      ]
+    }
+  ],
+  "start": {
+    "program": ["Tsumu_Light_Recompiled.exe", "TsumuLightRecomp-linux-x86_64.AppImage"],
+    "args": ["--no-launcher", "--disc", "{input:game}", "--memcard-dir", "{data}/saves"],
+    "env": { "TSUMU_RECOMP_DATA_DIR": "{data}" }
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "toml",
+      "file": [
+        { "path": "{install}/settings.toml", "if": "{install}/Tsumu_Light_Recompiled.exe" },
+        { "path": "{data}/settings.toml" }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "language",
+      "label": "Language",
+      "help": "English is the built-in fan translation. Japanese runs the game's original text.",
+      "choices": [
+        { "label": "English", "set": { "localization/language": "\"en\"" } },
+        { "label": "Japanese (original)", "set": { "localization/language": "\"off\"" } }
+      ],
+      "defaults": { "localization/language": "\"en\"" }
+    },
+    {
+      "id": "fullscreen",
+      "label": "Window Mode",
+      "choices": [
+        { "label": "Windowed", "set": { "video/fullscreen": "0" } },
+        { "label": "Borderless Fullscreen", "set": { "video/fullscreen": "1" } },
+        { "label": "Exclusive Fullscreen", "set": { "video/fullscreen": "2" } }
+      ],
+      "defaults": { "video/fullscreen": "0" }
+    }
+  ],
+  "saves": ["{data}/saves"],
+  "folders": {
+    "saves": [{ "path": "{data}/saves" }],
+    "mods": [
+      { "path": "{install}/mods", "if": "{install}/Tsumu_Light_Recompiled.exe" },
+      { "path": "{data}/mods" }
+    ]
+  },
+  "actions": [
+    { "id": "mods", "label": "Open Mods Folder", "open": "mods" }
+  ]
+}
